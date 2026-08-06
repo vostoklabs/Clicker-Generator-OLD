@@ -291,6 +291,10 @@ details.section-collapsible[open] > summary { padding-bottom: 14px; }
   border-color: var(--accent);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent);
 }
+.prow-subnote {
+  color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums;
+  margin-top: -1px;
+}
 
 /* Fit steppers (switch socket + switch stem tolerance): − [value] + row. */
 .tol-stepper { display: flex; align-items: center; gap: 8px; }
